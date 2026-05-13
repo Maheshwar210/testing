@@ -1,0 +1,6 @@
+export interface AIClientConfig {
+  /** Base URL of Open WebUI (e.g., https://falconai.planview-dev.io) */
+  baseUrl: string;
+    aiClientInstance = new AIClient({
+      baseUrl: process.env.OPENWEBUI_URL || 'https://falconai.planview-dev.io',
+      apiKey: process.env.OPENWEBUI_API_KEY || '',
